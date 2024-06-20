@@ -3,22 +3,23 @@ This repository is committed to my learning journey📚, with a specific focus o
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 STEPS TO FOLLOW😊
 -----------------
-1.Download Git
-2.Install the Git in the System
-3.Create a folder by right click the mouse 🖱️or using git command🧾 "mkdir <foldername>"
-4.In the folder open the terminal if created using mouse or Using "cd <foldername>"
-5.Follow the commands format in the below picture🖼️,After "git init" create a text file in and save it.
-6.Check in which branch we are using "git branch" [If it is in master move to main (Command: git branch -M main)]
-7.Commit the file using "git commit" followed by "git add"
-    - if Not logined to github it shows error before performing commit do,
-       -- git config --global user.email <your-github-mail>
-       -- git config --global user.name <your-github-username>
-8.Then, To move local repo to remote repo,
-    - "git remote origin" and then "git push" 
-9.Now By refreshing the git repository page we can view _the created text document_
+1.Download Git  
+2.Install the Git in the System  
+3.Create a folder by right click the mouse 🖱️or using git command🧾 "mkdir <foldername>"  
+4.In the folder open the terminal if created using mouse or Using "cd <foldername>"  
+5.Follow the commands format in the below picture🖼️,After "git init" create a text file in and save it.  
+6.Check in which branch we are using "git branch" [If it is in master move to main (Command: git branch -M main)]  
+7.Commit the file using "git commit" followed by "git add"  
+    - if Not logined to github it shows error before performing commit do,  
+        --> git config --global user.email <your-github-mail>  
+        --> git config --global user.name <your-github-username>  
+8.Then, To move local repo to remote repo,  
+     - "git remote origin" and then "git push"   
+9.Now By refreshing the git repository page we can view _the created text document_  
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/0b2bd3f2-b955-4e1d-a6bc-269a82786740)
-       After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In 
+       After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In Repository branch patter -<branchname> and give restriction which you want.After adding rule, go to the terminal and create another branch _"git checkout -b <branchname>"_ .To check✅, whether the branch is moved from main -> <branchname> .After this open the text document and edit [Note📒: The changes in one branch will not change the document in another branch].Using "**git status**" check whether the
+
 ![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/c2c5cb23-0608-4f45-a908-16b69923ec91)
 ![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/c750c016-8215-4950-9720-4bafc50b7449)
 
