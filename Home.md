@@ -18,12 +18,19 @@ STEPS TO FOLLOW😊
 9.Now By refreshing the git repository page we can view _the created text document_  
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/0b2bd3f2-b955-4e1d-a6bc-269a82786740)
-       After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In Repository branch patter -<branchname> and give restriction which you want.After adding rule, go to the terminal and create another branch _"git checkout -b <branchname>"_ .To check✅, whether the branch is moved from main -> <branchname> .After this open the text document and edit [Note📒: The changes in one branch will not change the document in another branch].Using "**git status**" check whether the
+       After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In Repository branch patter -<branchname> and give restriction which you want.After adding rule, go to the terminal and create another branch _"git checkout -b <branchname>"_ .To check✅, whether the branch is moved from main -> <branchname> .After this open the text document and edit [Note📒: The changes in one branch will not change the document in another branch].Using "**git status**" used to verify✅ the text document is modified or not.  
+       Again, "git add" and " git commit" are  performed,then move to GitHub a pull request will be shown.  
+    -- In Pull requests, create a pull request with a collaborator. The colaborator get a invitaion to their github mail
+    -- Then From Reviewers the colaborator need to accept the pull request to merge our changes.  
 
 ![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/c2c5cb23-0608-4f45-a908-16b69923ec91)
-![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/c750c016-8215-4950-9720-4bafc50b7449)
+      The Below picture🖼️ gives the rough view of pull request pages,  
 
+![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/c750c016-8215-4950-9720-4bafc50b7449)
+     Here one can see the merged pull request done after changes done in other branch local repo to chnage it in main repository😊👍
 ![image](https://github.com/srujotheesh/PullRequestTask/assets/105485964/58d4d632-a9fc-4c18-82c8-a2f6e51e49ba)
+ To learn more view other tasks and projects.........👋👋👋
+
   _**GIT COMMANDS DESCRIPTION🏫**_
   -----------------------------
    - **git init** -> With the help of this command, you can create a new Git repository in your current directory and store all of your project's configuration and version history in a hidden.git folder.
